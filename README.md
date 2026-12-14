@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> Stop wasting time looking at someone else's reality while doing nothing about yours.
+> We will outstretch the hand if you unclench your fist.
 
 <!-- QUOTE_END -->
 
