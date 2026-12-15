@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way.
+> Too many requests. Obtain an auth key for unlimited access.
 
 <!-- QUOTE_END -->
 
