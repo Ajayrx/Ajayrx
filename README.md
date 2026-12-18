@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> Forget mistakes. Forget failure. Forget everything except what you are going to do now and do it. Today is your lucky day!
+> The best leaders are constantly learning, curious about where they made mistakes and actively looking for areas where they might have it wrong.
 
 <!-- QUOTE_END -->
 
