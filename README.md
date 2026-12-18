@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> The first half of life is devoted to forming a healthy ego, the second half is going inward and letting go of it.
+> The chief cause of failure and unhappiness is trading what you want most for what you want right now.
 
 <!-- QUOTE_END -->
 
