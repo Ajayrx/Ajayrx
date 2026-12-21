@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> Be who you are and say what you feel because those who mind don't matter and those who matter don't mind.
+> Study logic and math, because once you've mastered them, you won't fear any book.
 
 <!-- QUOTE_END -->
 
