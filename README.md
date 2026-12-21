@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> Gratitude is the fairest blossom which springs from the soul.
+> All I can do is be me, whoever that is.
 
 <!-- QUOTE_END -->
 
