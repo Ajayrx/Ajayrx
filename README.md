@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> Never test the depth of river with both the feet.
+> If there's a definition of freedom, I think it's this: living life on your terms.
 
 <!-- QUOTE_END -->
 
