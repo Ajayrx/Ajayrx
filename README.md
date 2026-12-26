@@ -70,7 +70,7 @@ Enough about the code, here’s the person behind it <img src="https://emojis.sl
 
 <img src="https://img.shields.io/badge/📜%20Quote%20of%20the%20Moment!-53A2FE" style="height: 35px;"/>
 
-> There is a wisdom of the head, and there is a wisdom of the heart.
+> Genius is the ability to act rightly without precedent - the power to do the right thing the first time.
 
 <!-- QUOTE_END -->
 
